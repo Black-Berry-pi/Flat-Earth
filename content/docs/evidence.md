@@ -16,6 +16,8 @@ Several independent observations fit a globe:
 - **Time and sunlight:** Different longitudes experience local noon at different times, and the angle and duration of daylight vary with latitude and season.
 - **Measurements from above:** The horizon drops with increasing altitude, and surveys, navigation, and satellite observations use the same consistent global geometry.
 
+{{< illustration src="images/lunar-eclipse.svg" alt="A diagram showing the Sun, Earth, Earth's shadow, and the Moon aligned during a lunar eclipse." width="1200" height="500" caption="During a lunar eclipse, the Moon passes through Earth's shadow. Diagram not to scale." >}}
+
 Experiments with cameras, zoom lenses, or high-altitude balloons can be useful, but they need controls for lens distortion, camera orientation, altitude, and atmospheric refraction. A single image or trial is not enough to replace a model that predicts distances, flight times, and star positions around the world.
 
 For the measured shape and dimensions, see the [NASA and NOAA references](sources).

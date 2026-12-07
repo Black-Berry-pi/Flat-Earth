@@ -7,6 +7,8 @@ Earth can look flat from where we stand, but measurements made at many scales sh
 
 {{< illustration src="images/earth-shape.svg" alt="A stylized globe with latitude and longitude lines, representing how observations from around the world fit together." width="1200" height="620" caption="Earth is slightly flattened at the poles; independent observations measure the same globe." >}}
 
+{{< illustration src="https://science.nasa.gov/wp-content/uploads/2023/05/earth-1-jpg.webp?w=1600" remote="true" alt="A NASA image of Earth, showing its blue oceans, clouds, and curved edge against space." width="1600" height="900" caption="Earth from NASA's Earth overview. Image credit: NASA." >}}
+
 ## Explore the evidence
 
 {{< cards >}}

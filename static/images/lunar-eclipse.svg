@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-labelledby="title description">
+  <title id="title">Lunar eclipse alignment</title>
+  <desc id="description">The Sun, Earth, and Moon align, with the Moon passing through Earth's umbra.</desc>
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111b31"/>
+      <stop offset="1" stop-color="#1b2c47"/>
+    </linearGradient>
+    <radialGradient id="sun">
+      <stop offset="0" stop-color="#fff5c8"/>
+      <stop offset="1" stop-color="#f2ad4e"/>
+    </radialGradient>
+    <radialGradient id="earth" cx="30%" cy="28%">
+      <stop offset="0" stop-color="#55b5d1"/>
+      <stop offset="1" stop-color="#235886"/>
+    </radialGradient>
+    <clipPath id="earthClip">
+      <circle cx="550" cy="250" r="48"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="500" rx="24" fill="url(#space)"/>
+  <g fill="#dcecff" opacity=".72">
+    <circle cx="85" cy="70" r="2"/><circle cx="335" cy="103" r="1.5"/>
+    <circle cx="1040" cy="88" r="2"/><circle cx="1115" cy="392" r="1.5"/>
+    <circle cx="310" cy="407" r="2"/><circle cx="740" cy="82" r="1.5"/>
+  </g>
+  <g stroke="#f4c76d" stroke-width="2" opacity=".55">
+    <path d="M204 211L502 211"/><path d="M204 289L502 289"/>
+  </g>
+  <path d="M598 211L930 171L930 329L598 289Z" fill="#25324a" opacity=".72"/>
+  <path d="M598 222L900 236L900 264L598 278Z" fill="#080d18" opacity=".9"/>
+  <g stroke="#9eb4cf" stroke-width="1.5" stroke-dasharray="7 7" opacity=".65">
+    <path d="M205 250H1000"/>
+  </g>
+  <circle cx="145" cy="250" r="62" fill="url(#sun)" stroke="#ffe8aa" stroke-width="3"/>
+  <circle cx="550" cy="250" r="48" fill="url(#earth)" stroke="#a9e3f0" stroke-width="2"/>
+  <g clip-path="url(#earthClip)" fill="none" stroke="#d4f4ff" opacity=".52">
+    <ellipse cx="550" cy="250" rx="18" ry="48"/>
+    <ellipse cx="550" cy="250" rx="38" ry="48"/>
+    <ellipse cx="550" cy="250" rx="48" ry="17"/>
+  </g>
+  <circle cx="825" cy="250" r="27" fill="#9c5e65" stroke="#e5a5a2" stroke-width="3"/>
+  <path d="M808 232a27 27 0 0 1 32 37a27 27 0 0 0-32-37Z" fill="#c9857d" opacity=".7"/>
+  <g fill="#f3f6fc" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="650">
+    <text x="145" y="350" text-anchor="middle">SUN</text>
+    <text x="550" y="350" text-anchor="middle">EARTH</text>
+    <text x="825" y="350" text-anchor="middle">MOON</text>
+  </g>
+  <g fill="#d0dced" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15">
+    <text x="760" y="187" text-anchor="middle">Earth's shadow</text>
+    <text x="825" y="391" text-anchor="middle">inside the umbra</text>
+    <text x="600" y="455" text-anchor="middle" fill="#a9bfd5">Alignment shown for explanation; distances and sizes are not to scale.</text>
+  </g>
+  <path d="M825 365v-42" stroke="#d0dced" stroke-width="1.5"/>
+</svg>

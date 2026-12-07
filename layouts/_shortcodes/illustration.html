@@ -1,7 +1,10 @@
 {{- $src := .Get "src" -}}
 {{- $alt := .Get "alt" -}}
+{{- if not (.Get "remote") -}}
+  {{- $src = $src | relURL -}}
+{{- end -}}
 <figure style="margin: 1.75rem 0;">
-  <img src="{{ $src | relURL }}" alt="{{ $alt }}" width="{{ .Get "width" }}" height="{{ .Get "height" }}" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; border-radius: 0.75rem;">
+  <img src="{{ $src }}" alt="{{ $alt }}" width="{{ .Get "width" }}" height="{{ .Get "height" }}" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; border-radius: 0.75rem;">
   {{- with .Get "caption" }}
   <figcaption style="margin-top: 0.5rem; text-align: center; font-size: 0.875rem; opacity: 0.8;">{{ . }}</figcaption>
   {{- end }}
