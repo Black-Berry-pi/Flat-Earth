@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-labelledby="title description">
+  <title id="title">Comparing shadows at two places on Earth</title>
+  <desc id="description">Parallel sunlight meets two vertical posts at different angles on a curved Earth, producing different shadow lengths.</desc>
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8f6ee"/>
+      <stop offset="1" stop-color="#edf4f2"/>
+    </linearGradient>
+    <linearGradient id="planet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5ab0bf"/>
+      <stop offset="1" stop-color="#26708d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="500" rx="24" fill="url(#space)"/>
+  <circle cx="112" cy="115" r="44" fill="#efb95e"/>
+  <g stroke="#e5aa4a" stroke-width="3" opacity=".88">
+    <path d="M163 105L500 200"/><path d="M161 128L875 267"/>
+    <path d="M151 147L1050 354"/>
+  </g>
+  <path d="M145 440 Q600 120 1055 440 Q600 700 145 440Z" fill="url(#planet)"/>
+  <path d="M145 440 Q600 120 1055 440" fill="none" stroke="#175873" stroke-width="4"/>
+  <g stroke="#f6fbf7" stroke-width="8" stroke-linecap="round">
+    <path d="M402 237l8 71"/><path d="M798 237l-8 71"/>
+  </g>
+  <g stroke="#f4bc62" stroke-width="5" stroke-linecap="round">
+    <path d="M410 308l76-19"/><path d="M790 308l22 7"/>
+  </g>
+  <g fill="#17344f" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="74" y="222" font-size="18" font-weight="700">PARALLEL SUNLIGHT</text>
+    <text x="355" y="399" font-size="17" font-weight="600">Place A</text>
+    <text x="756" y="399" font-size="17" font-weight="600">Place B</text>
+    <text x="365" y="248" font-size="15">longer shadow</text>
+    <text x="744" y="248" font-size="15">shorter shadow</text>
+    <text x="600" y="468" text-anchor="middle" font-size="16" fill="#e9f8f8">Curved surface · local verticals point in different directions</text>
+  </g>
+  <g stroke="#17344f" stroke-width="2" stroke-dasharray="6 6" fill="none" opacity=".65">
+    <path d="M410 308L410 430"/><path d="M790 308L790 430"/>
+  </g>
+</svg>

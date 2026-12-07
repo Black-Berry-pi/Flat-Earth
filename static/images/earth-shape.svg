@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title description">
+  <title id="title">Earth's shape and global observations</title>
+  <desc id="description">A stylized blue-green Earth with latitude and longitude lines against a starry night sky.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101c36"/>
+      <stop offset="1" stop-color="#172b49"/>
+    </linearGradient>
+    <radialGradient id="ocean" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#54b8d1"/>
+      <stop offset="1" stop-color="#17618b"/>
+    </radialGradient>
+    <clipPath id="earthClip">
+      <ellipse cx="835" cy="320" rx="226" ry="207"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="620" rx="28" fill="url(#background)"/>
+  <g fill="#e4f2ff" opacity=".8">
+    <circle cx="92" cy="93" r="2"/><circle cx="428" cy="104" r="2"/>
+    <circle cx="1110" cy="102" r="2"/><circle cx="1050" cy="506" r="2"/>
+    <circle cx="536" cy="515" r="1.5"/><circle cx="111" cy="465" r="1.5"/>
+    <circle cx="658" cy="113" r="1.5"/><circle cx="1010" cy="230" r="1.5"/>
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="88" y="185" fill="#8de0d1" font-size="17" font-weight="700" letter-spacing="3">A MEASURABLE WORLD</text>
+    <text x="88" y="246" fill="#f3f7ff" font-size="43" font-weight="700">One globe.</text>
+    <text x="88" y="300" fill="#f3f7ff" font-size="43" font-weight="700">Many ways</text>
+    <text x="88" y="354" fill="#f3f7ff" font-size="43" font-weight="700">to measure it.</text>
+    <text x="90" y="411" fill="#bfd0e5" font-size="19">Navigation · astronomy · surveying</text>
+    <path d="M90 455h310" stroke="#8de0d1" stroke-width="2" opacity=".7"/>
+    <text x="90" y="494" fill="#dbe8f6" font-size="17">Earth is nearly spherical,</text>
+    <text x="90" y="520" fill="#dbe8f6" font-size="17">slightly wider at the equator.</text>
+  </g>
+  <ellipse cx="835" cy="320" rx="226" ry="207" fill="url(#ocean)" stroke="#a5e8f4" stroke-width="3"/>
+  <g clip-path="url(#earthClip)">
+    <path d="M689 193l27-23 27 9 10 23 25 7 11 22-18 17-28-2-10 19-25 2-9 25-27-5-13-25-24-9 3-27 21-14z" fill="#67bb91"/>
+    <path d="M763 304l31 2 17 20-5 29 18 24-9 37-18 39-25-14-14-38-13-20 8-31-13-20z" fill="#71c99b"/>
+    <path d="M853 180l37-19 41 8 15 21 39-3 31 25-14 25-40 7-14 27-35-5-19 22-35-9-24-27 14-30-14-20z" fill="#67bb91"/>
+    <path d="M939 330l24 7 11 25-17 16-23-8z" fill="#71c99b"/>
+    <path d="M610 320h450M835 112v416" fill="none" stroke="#d7f4ff" stroke-width="1.4" opacity=".35"/>
+    <ellipse cx="835" cy="320" rx="88" ry="207" fill="none" stroke="#d7f4ff" stroke-width="1.5" opacity=".48"/>
+    <ellipse cx="835" cy="320" rx="165" ry="207" fill="none" stroke="#d7f4ff" stroke-width="1.2" opacity=".3"/>
+    <ellipse cx="835" cy="320" rx="226" ry="77" fill="none" stroke="#d7f4ff" stroke-width="1.3" opacity=".42"/>
+    <ellipse cx="835" cy="320" rx="226" ry="145" fill="none" stroke="#d7f4ff" stroke-width="1.2" opacity=".3"/>
+  </g>
+  <ellipse cx="835" cy="320" rx="226" ry="207" fill="none" stroke="#a5e8f4" stroke-width="3"/>
+  <g fill="#8de0d1">
+    <circle cx="664" cy="397" r="5"/><circle cx="1003" cy="266" r="5"/>
+  </g>
+  <g stroke="#8de0d1" stroke-width="1.5" opacity=".8">
+    <path d="M664 397l-31 34h-42"/><path d="M1003 266l37-34h47"/>
+  </g>
+  <g fill="#d9e8f5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14">
+    <text x="532" y="451">independent observation</text>
+    <text x="1092" y="228" text-anchor="end">global geometry</text>
+  </g>
+</svg>

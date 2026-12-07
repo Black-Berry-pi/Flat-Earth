@@ -5,6 +5,8 @@ toc: false
 
 Earth can look flat from where we stand, but measurements made at many scales show that it is a slightly flattened, irregular globe: an **oblate spheroid**. This site examines common flat-Earth claims, the observations behind Earth's shape, and why a complete model must explain all of them.
 
+{{< illustration src="images/earth-shape.svg" alt="A stylized globe with latitude and longitude lines, representing how observations from around the world fit together." width="1200" height="620" caption="Earth is slightly flattened at the poles; independent observations measure the same globe." >}}
+
 ## Explore the evidence
 
 {{< cards >}}

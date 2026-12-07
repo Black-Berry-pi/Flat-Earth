@@ -6,6 +6,8 @@ weight: 4
 
 Earth is so large that its curvature is subtle over everyday distances. From about two metres above a level surface, the geometric horizon is roughly five kilometres away. A nearby horizon looking level is therefore unsurprising; it does not show that the entire surface is flat.
 
+{{< illustration src="images/horizon-observation.svg" alt="A schematic observer on a higher shore sees a distant ship whose lower hull is hidden by the curved horizon." width="1200" height="500" caption="A schematic view of how a distant ship can disappear below the horizon; atmospheric conditions also affect visibility." >}}
+
 Several independent observations fit a globe:
 
 - **The horizon and ships:** As a ship moves farther away, its lower parts disappear before its upper parts. From a higher viewpoint, more of a distant object can be seen. Atmospheric conditions can affect visibility, so observations are strongest when distance, height, and weather are considered.

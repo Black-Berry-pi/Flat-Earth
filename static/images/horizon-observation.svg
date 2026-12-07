@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-labelledby="title description">
+  <title id="title">A distant ship passing below the horizon</title>
+  <desc id="description">A schematic view from a higher shoreline showing a ship's lower hull hidden by Earth's curved surface.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaf4fb"/>
+      <stop offset="1" stop-color="#d4e9ef"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#287d9a"/>
+      <stop offset="1" stop-color="#153d63"/>
+    </linearGradient>
+    <clipPath id="skyAboveHorizon" clipPathUnits="userSpaceOnUse">
+      <path d="M-10 0H180V80 Q80 54 -10 60Z"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="500" rx="24" fill="url(#sky)"/>
+  <circle cx="1020" cy="90" r="38" fill="#efb95e" opacity=".92"/>
+  <path d="M0 315 Q600 220 1200 315 V500 H0Z" fill="url(#sea)"/>
+  <g fill="none" stroke="#bce6ed" stroke-width="2" opacity=".55">
+    <path d="M510 340q90-12 180 0"/><path d="M760 366q110-15 220 0"/>
+    <path d="M175 383q100-14 200 0"/>
+  </g>
+  <g transform="translate(812 222)" clip-path="url(#skyAboveHorizon)" fill="#17344f">
+    <path d="M0 51h154l-19 23H22z"/>
+    <path d="M58 12h50v39H58zM70 0h27v12H70z"/>
+    <path d="M84 0v-17" stroke="#17344f" stroke-width="4"/>
+    <path d="M82 7l37 9" stroke="#f4f8fa" stroke-width="3"/>
+  </g>
+  <path d="M0 315 Q600 220 1200 315" fill="none" stroke="#f4fbff" stroke-width="3"/>
+  <g transform="translate(130 275)">
+    <path d="M20 115l18-67h30l20 67" fill="#365d73"/>
+    <circle cx="53" cy="32" r="13" fill="#17344f"/>
+    <path d="M53 46v42m0-26-20 18m20-18 22 17m-22 9-16 29m16-29 17 29" fill="none" stroke="#17344f" stroke-width="8" stroke-linecap="round"/>
+    <path d="M91 46l24-14" stroke="#38a0b7" stroke-width="2" stroke-dasharray="6 6"/>
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <rect x="52" y="42" width="246" height="40" rx="20" fill="#fff" opacity=".82"/>
+    <text x="175" y="68" text-anchor="middle" fill="#23465e" font-size="16" font-weight="700">SCHEMATIC — NOT TO SCALE</text>
+    <text x="828" y="192" fill="#23465e" font-size="16" font-weight="600">Only the upper part remains visible</text>
+    <path d="M900 199l11 18" stroke="#23465e" stroke-width="1.5"/>
+  </g>
+</svg>
