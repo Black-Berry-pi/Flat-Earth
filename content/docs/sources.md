@@ -15,3 +15,5 @@ The overview also describes commonly observed consequences of Earth's geometry. 
 
 - NASA, [Earth](https://science.nasa.gov/earth/facts/) — Earth image used on the homepage.
 - NASA, [Earthrise](https://science.nasa.gov/resource/earthrise/) — Lunar Orbiter 1 image of Earth above the lunar horizon.
+- NOAA/NESDIS, [GOES-19 full-disk imagery](https://www.star.nesdis.noaa.gov/goes/sector.php?sat=G19&sector=fd) — live full-disk GeoColor satellite imagery shown in the gallery.
+- NOAA/NESDIS, [GOES-19 imagery](https://www.star.nesdis.noaa.gov/goes/) — live CONUS and regional GeoColor views shown in the satellite gallery.

@@ -1,0 +1,91 @@
+<section class="satellite-gallery-section" aria-labelledby="live-satellite-heading">
+  <h2 id="live-satellite-heading">Live NOAA imagery</h2>
+  <p class="satellite-gallery-note">Current GeoColor composites refresh every 10 minutes.</p>
+  <div class="satellite-gallery satellite-gallery-live">
+    <figure class="satellite-gallery-card">
+      <a href="https://www.star.nesdis.noaa.gov/goes/sector.php?sat=G19&amp;sector=fd" target="_blank" rel="noopener noreferrer">
+        <img class="satellite-live-image" data-live-url="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/1808x1808.jpg" src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/1808x1808.jpg" alt="Live full-disk Earth imagery from NOAA GOES-19" width="1808" height="1808" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span class="satellite-label">Live</span><strong>Full disk</strong><span>NOAA/NESDIS GOES-19</span></figcaption>
+    </figure>
+
+    <figure class="satellite-gallery-card">
+      <a href="https://www.star.nesdis.noaa.gov/goes/sector.php?sat=G19&amp;sector=c" target="_blank" rel="noopener noreferrer">
+        <img class="satellite-live-image" data-live-url="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg" src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/CONUS/GEOCOLOR/1250x750.jpg" alt="Live CONUS satellite imagery from NOAA GOES-19" width="1250" height="750" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span class="satellite-label">Live</span><strong>CONUS</strong><span>NOAA/NESDIS GOES-19</span></figcaption>
+    </figure>
+
+    <figure class="satellite-gallery-card">
+      <a href="https://www.star.nesdis.noaa.gov/goes/sector.php?sat=G19&amp;sector=ne" target="_blank" rel="noopener noreferrer">
+        <img class="satellite-live-image" data-live-url="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/SECTOR/ne/GEOCOLOR/1200x1200.jpg" src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/SECTOR/ne/GEOCOLOR/1200x1200.jpg" alt="Live northeast regional satellite imagery from NOAA GOES-19" width="1200" height="1200" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span class="satellite-label">Live</span><strong>Northeast region</strong><span>NOAA/NESDIS GOES-19</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="satellite-gallery-section" aria-labelledby="captured-satellite-heading">
+  <h2 id="captured-satellite-heading">Captured NASA imagery</h2>
+  <p class="satellite-gallery-note">These are mission photographs, not real-time views.</p>
+  <div class="satellite-gallery satellite-gallery-captured">
+    <figure class="satellite-gallery-card">
+      <a href="https://science.nasa.gov/wp-content/uploads/2023/05/earth-1-jpg.webp?w=1600" target="_blank" rel="noopener noreferrer">
+        <img src="https://science.nasa.gov/wp-content/uploads/2023/05/earth-1-jpg.webp?w=1600" alt="NASA view of Earth from space" width="1600" height="900" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span class="satellite-label satellite-label-captured">Captured</span><strong>Earth overview</strong><span>NASA</span></figcaption>
+    </figure>
+
+    <figure class="satellite-gallery-card">
+      <a href="https://science.nasa.gov/resource/earthrise/" target="_blank" rel="noopener noreferrer">
+        <img src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/lunar-science/2023/08/1102_h2_1.jpg?w=2048&amp;h=2048&amp;fit=clip" alt="Earthrise above the lunar horizon captured during the Lunar Orbiter 1 mission" width="2048" height="2048" loading="lazy" decoding="async">
+      </a>
+      <figcaption><span class="satellite-label satellite-label-captured">Captured</span><strong>Earthrise</strong><span>NASA/Lunar Orbiter 1</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<script>
+  (() => {
+    const refresh = () => {
+      document.querySelectorAll(".satellite-live-image").forEach((image) => {
+        const baseUrl = image.dataset.liveUrl;
+        if (baseUrl) image.src = baseUrl + "?refresh=" + Date.now();
+      });
+    };
+
+    document.querySelectorAll(".satellite-live-image").forEach((image) => {
+      image.addEventListener("error", () => {
+        const card = image.closest(".satellite-gallery-card");
+        if (card) card.classList.add("satellite-image-error");
+      });
+    });
+
+    refresh();
+    window.setInterval(refresh, 10 * 60 * 1000);
+  })();
+</script>
+
+<style>
+  .satellite-gallery-section { margin: 2.5rem 0; }
+  .satellite-gallery-section h2 { margin-bottom: 0.25rem; }
+  .satellite-gallery-note { margin: 0 0 1rem; opacity: 0.75; }
+  .satellite-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+  .satellite-gallery-live { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .satellite-gallery-card { min-width: 0; margin: 0; overflow: hidden; border: 1px solid rgba(128, 128, 128, 0.25); border-radius: 0.75rem; background: rgba(128, 128, 128, 0.04); }
+  .satellite-gallery-card a { display: block; overflow: hidden; }
+  .satellite-gallery-card img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; transition: transform 180ms ease; }
+  .satellite-gallery-live .satellite-gallery-card:nth-child(2) img { aspect-ratio: 5 / 3; }
+  .satellite-gallery-captured .satellite-gallery-card:first-child img { aspect-ratio: 16 / 9; }
+  .satellite-gallery-card a:hover img { transform: scale(1.015); }
+  .satellite-gallery-card figcaption { display: grid; gap: 0.15rem; padding: 0.75rem; font-size: 0.875rem; }
+  .satellite-gallery-card figcaption > span:last-child { opacity: 0.7; }
+  .satellite-label { width: fit-content; margin-bottom: 0.15rem; padding: 0.12rem 0.45rem; border-radius: 999px; background: #1677b0; color: #fff; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+  .satellite-label-captured { background: #64748b; }
+  .satellite-image-error { border-color: #dc2626; }
+  .satellite-image-error::after { display: block; padding: 0.75rem; content: "Image unavailable - open the source to retry"; color: #dc2626; font-size: 0.8rem; }
+  @media (max-width: 960px) { .satellite-gallery-live { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) {
+    .satellite-gallery, .satellite-gallery-live { grid-template-columns: 1fr; }
+  }
+</style>

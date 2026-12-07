@@ -13,6 +13,7 @@ Earth can look flat from where we stand, but measurements made at many scales sh
 
 {{< cards >}}
   {{< card link="docs" title="Start here" subtitle="A concise overview of Earth's shape" icon="globe-alt" >}}
+  {{< card link="gallery" title="Satellite gallery" subtitle="Live NOAA views and captured NASA images" icon="photograph" >}}
   {{< card link="docs/claims" title="Common claims" subtitle="What flat-Earth arguments say" icon="chat-alt" >}}
   {{< card link="docs/evidence" title="Evidence" subtitle="Observations that fit a globe" icon="search" >}}
   {{< card link="docs/verdict" title="The verdict" subtitle="What the evidence supports" icon="check-circle" >}}
